@@ -1,0 +1,7 @@
+{
+  "name": "Боги Вальхаллы: Online",
+  "description": "Стратегическая игра в Telegram Mini App, где вы строите деревню викингов, тренируете героев и сражаетесь за славу.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
